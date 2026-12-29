@@ -1,62 +1,62 @@
 <h1 align="center">Konnichiwa 👋, I'm Reza Mulia Putra</h1>
-<h3 align="center">A Computer Science Student from State University of Medan, Passionate in Backend and AI.</h3>
 
-- 👨‍💻 All of my projects are available at <a href="https://realitaa.dev" target="blank">https://realitaa.dev</a>
+<p align="center">
+  Full-stack developer and Computer Science student at Universitas Negeri Medan, Indonesia.<br />
+  I like to find out how things work, why someone built them that way, and whether there is a better way to do it.
+</p>
 
-- 📫 How to reach me <a href="mailto:rezaputramulia@gmail.com">rezaputramulia@gmail.com</a>
+<p align="center">
+  <a href="https://realitaa.dev"><b>realitaa.dev</b></a> ·
+  <a href="https://realitaa.dev/cv/reza-mulia-putra-en.pdf">Resume</a> ·
+  <a href="mailto:rezaputramulia@gmail.com">Email</a>
+</p>
 
-- ⚡ Fun fact **Anime lover**
+## Things I've built
 
-<h3 align="left">Connect with me:</h3>
-<div style="display: flex;">
-  <a href="https://linkedin.com/in/realitaa" target="blank"><img align="center" src="./assets/devicon--linkedin.svg" alt="Linkedin Icon" height="40" width="45" /></a>
-  &hairsp;
-  <a href="https://instagram.com/reza_mputra01" target="blank"><img align="center" src="./assets/instagram.svg" alt="Instagram Icon" height="40" width="45" /></a>
-  &hairsp;
-  <a href="https://discord.com/users/911091445736304700" target="blank"><img align="center" src="./assets/logos--discord-icon.svg" alt="Telegram Icon" height="40" width="45" /></a>
-  </a>
-  &hairsp;
-  <a href="https://t.me/Realitaa822" target="blank"><img align="center" src="./assets/logos--telegram.svg" alt="Discord Icon" height="40" width="45" /></a>
-</div>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**MagangHub**](https://realitaa.dev/work/maganghub/) ([live](https://maganghub.csunimed.com)) | Runs my program's internships, from forming a group to the final certificate. In use. | Laravel, Vue, TypeScript, Inertia.js |
+| [**EcrivaAI**](https://realitaa.dev/work/ecrivaai/) ([live](https://ecrivai.csunimed.com)) | Essay assessment where AI gives the first feedback and teachers add their own scores. In a research trial. | Laravel, Vue, Gemini API |
+| [**ProcessQueue Scheduler**](https://realitaa.dev/work/processqueue-scheduler/) ([live](https://processqueue.realitaa.dev), [code](https://github.com/Realitaa/processqueue-scheduler)) | Animates seven CPU scheduling algorithms and explains every decision the scheduler makes. | Vue, TypeScript, Vitest |
+| [**YouTubeDiscordPresence**](https://realitaa.dev/work/youtube-discord-presence/) ([code](https://github.com/Realitaa/YouTubeDiscordPresence)) | My fork of [XFG16's project](https://github.com/XFG16/YouTubeDiscordPresence), with a new Rust host that brings it to Linux. | Rust, GitHub Actions |
+| [**FloodEvac**](https://realitaa.dev/work/floodevac/) ([code](https://github.com/Realitaa/floodevac)) | Finds evacuation routes around simulated floods, using roads and terrain. A prototype. | Python, NetworkX, GeoPandas |
 
-<h3 align="left">Languages:</h3>
+[All projects, with the problem and the decisions behind each one →](https://realitaa.dev/work/)
 
-<div style="display: flex;">
-  <a href="https://info.cern.ch/hypertext/WWW/TheProject.html" target="blank"><img align="center" src="./assets/logos--html-5.svg" alt="HTML Icon" height="40" width="45" /></a>
-  &hairsp;
-  <a href="https://www.w3.org/Style/CSS/Overview.en.html" target="blank"><img align="center" src="./assets/logos--css.svg" alt="CSS Icon" height="40" width="45" /></a>
-  &hairsp;
-  <a href="https://ecma-international.org/publications-and-standards/standards/ecma-262/" target="blank"><img align="center" src="./assets/devicon--javascript.svg" alt="Javascript Icon" height="40" width="45" /></a>
-  &hairsp;
-  <a href="https://php.net" target="blank"><img align="center" src="./assets/devicon--php.svg" alt="PHP Icon" height="40" width="45" /></a>
-  </a>
-  &hairsp;
-  <a href="https://www.typescriptlang.org" target="blank"><img align="center" src="./assets/devicon--typescript.svg" alt="Typescript Icon" height="40" width="45" /></a>
-  </a>
-</div>
+## Areas I explore
 
-<h3 align="left">Frameworks:</h3>
+- **Backend and system design:** how services split work, and what happens when one part stops answering.
+- **Fullstack development:** following a feature from the database to the button.
+- **Artificial intelligence:** what models can be trusted with, and where they fail.
+- **Systems programming:** operating systems, memory, and processes.
 
-<a href="https://getbootstrap.com/" target="blank"><img align="center" src="./assets/devicon--bootstrap.svg" alt="Bootstrap 6 Icon" height="40" width="45" /></a>
-<a href="https://tailwindcss.com/" target="blank"><img align="center" src="./assets/devicon--tailwindcss.svg" alt="Tailwindcss Icon" height="40" width="45" /></a>
-<a href="https://vuejs.org/" target="blank"><img align="center" src="./assets/material-icon-theme--vue.svg" alt="Vue Icon" height="40" width="45" /></a>
-<a href="https://nuxt.com/" target="blank"><img align="center" src="./assets/devicon--nuxt.svg" alt="Nuxt Icon" height="40" width="45" /></a>
-<a href="https://codeigniter.com/" target="blank"><img align="center" src="./assets/logos--codeigniter-icon.svg" alt="Codeigniter 4 Icon" height="40" width="45" /></a>
-<a href="https://laravel.com/" target="blank"><img align="center" src="./assets/devicon--laravel.svg" alt="Laravel Icon" height="40" width="45" /></a>
-<a href="https://v2.tauri.app/" target="blank"><img align="center" src="./assets/devicon--tauri.svg" alt="Tauri Icon" height="40" width="45" /></a>
+## What I build with
 
-<h3 align="left">Tools:</h3>
+- **Languages:** TypeScript, JavaScript, PHP, Python, Rust
+- **Backend:** Laravel, CodeIgniter, Django, Express, hapi
+- **Frontend:** Vue, Nuxt, Svelte, Livewire, Alpine.js, Tailwind CSS
+- **Data and cloud:** PostgreSQL, Redis, RabbitMQ, Supabase, AWS, Cloudflare
 
-<a href="https://git-scm.com/" target="blank"><img align="center" src="./assets/devicon--git.svg" alt="Git Icon" height="40" width="45" /></a>
-<a href="https://github.com/" target="blank"><img align="center" src="./assets/bi--github.svg" alt="Github Icon" height="40" width="45" /></a>
-<a href="https://9router.com/" target="blank"><img align="center" src="./assets/selfhst--9router.svg" alt="9Router Icon" height="40" width="45" /></a>
+I completed Dicoding's back-end path up to the [expert level](https://www.dicoding.com/certificates/JMZVV5DYRZN9). [All credentials →](https://realitaa.dev/credentials/)
 
-<h3 align="left">Github Stats:</h3>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=realitaa&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="realitaa" /></p>
+## GitHub stats
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=realitaa&show_icons=true&theme=tokyonight&locale=en" alt="realitaa" /></p>
+<p>
+  <img src="https://raw.githubusercontent.com/Realitaa/Realitaa/cards/stats.svg" alt="Reza's GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Realitaa/Realitaa/cards/top-langs.svg" alt="Reza's most used languages" />
+</p>
 
-<h3 align="left">Visitor:</h3>
+## Say hello
+
+I like hearing about hard engineering problems and from people who enjoy making things. We can talk about anime too.
+
+<p>
+  <a href="https://www.linkedin.com/in/realitaa"><img src="./assets/devicon--linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
+  <a href="https://www.instagram.com/reza_mputra01"><img src="./assets/instagram.svg" alt="Instagram" height="36" /></a>&nbsp;
+  <a href="https://discord.com/users/911091445736304700"><img src="./assets/logos--discord-icon.svg" alt="Discord" height="36" /></a>&nbsp;
+  <a href="https://t.me/Realitaa822"><img src="./assets/logos--telegram.svg" alt="Telegram" height="36" /></a>
+</p>
+
 <p align="center">
 <img align="center" alt="count" src="https://count.getloli.com/get/@:Realitaa?theme=booru-lewd&scale=2">
 </p>
