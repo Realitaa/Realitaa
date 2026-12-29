@@ -1,43 +1,23 @@
 <h1 align="center">Konnichiwa 👋, I'm Reza Mulia Putra</h1>
 
-<p align="center">
-  Full-stack developer and Computer Science student at Universitas Negeri Medan, Indonesia.<br />
-  I like to find out how things work, why someone built them that way, and whether there is a better way to do it.
-</p>
+I study Computer Science at Universitas Negeri Medan, Indonesia, and build full-stack web apps. I like to find out how things work and why someone built them that way. When I'm not coding, talk to me about anime.
 
-<p align="center">
-  <a href="https://realitaa.dev"><b>realitaa.dev</b></a> ·
-  <a href="https://realitaa.dev/cv/reza-mulia-putra-en.pdf">Resume</a> ·
-  <a href="mailto:rezaputramulia@gmail.com">Email</a>
-</p>
+## Right now
 
-## Things I've built
+- 🔭 Working on [EcrivaAI](https://realitaa.dev/work/ecrivaai/), where AI gives the first feedback on student essays and teachers add their own scores. It's in a research trial.
+- 🌱 Exploring AI: what models can be trusted with, and where they fail.
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**MagangHub**](https://realitaa.dev/work/maganghub/) ([live](https://maganghub.csunimed.com)) | Runs my program's internships, from forming a group to the final certificate. In use. | Laravel, Vue, TypeScript, Inertia.js |
-| [**EcrivaAI**](https://realitaa.dev/work/ecrivaai/) ([live](https://ecrivai.csunimed.com)) | Essay assessment where AI gives the first feedback and teachers add their own scores. In a research trial. | Laravel, Vue, Gemini API |
-| [**ProcessQueue Scheduler**](https://realitaa.dev/work/processqueue-scheduler/) ([live](https://processqueue.realitaa.dev), [code](https://github.com/Realitaa/processqueue-scheduler)) | Animates seven CPU scheduling algorithms and explains every decision the scheduler makes. | Vue, TypeScript, Vitest |
-| [**YouTubeDiscordPresence**](https://realitaa.dev/work/youtube-discord-presence/) ([code](https://github.com/Realitaa/YouTubeDiscordPresence)) | My fork of [XFG16's project](https://github.com/XFG16/YouTubeDiscordPresence), with a new Rust host that brings it to Linux. | Rust, GitHub Actions |
-| [**FloodEvac**](https://realitaa.dev/work/floodevac/) ([code](https://github.com/Realitaa/floodevac)) | Finds evacuation routes around simulated floods, using roads and terrain. A prototype. | Python, NetworkX, GeoPandas |
+## Some things I made
 
-[All projects, with the problem and the decisions behind each one →](https://realitaa.dev/work/)
+- [ProcessQueue Scheduler](https://github.com/Realitaa/processqueue-scheduler): watch seven CPU scheduling algorithms make their decisions.
+- [YouTubeDiscordPresence](https://github.com/Realitaa/YouTubeDiscordPresence): my fork of [XFG16's project](https://github.com/XFG16/YouTubeDiscordPresence), with a Rust host that brings it to Linux.
+- [MagangHub](https://maganghub.csunimed.com): runs my study program's internships.
 
-## Areas I explore
+The rest, and the stories behind them, are on [realitaa.dev](https://realitaa.dev).
 
-- **Backend and system design:** how services split work, and what happens when one part stops answering.
-- **Fullstack development:** following a feature from the database to the button.
-- **Artificial intelligence:** what models can be trusted with, and where they fail.
-- **Systems programming:** operating systems, memory, and processes.
+## What I usually reach for
 
-## What I build with
-
-- **Languages:** TypeScript, JavaScript, PHP, Python, Rust
-- **Backend:** Laravel, CodeIgniter, Django, Express, hapi
-- **Frontend:** Vue, Nuxt, Svelte, Livewire, Alpine.js, Tailwind CSS
-- **Data and cloud:** PostgreSQL, Redis, RabbitMQ, Supabase, AWS, Cloudflare
-
-I completed Dicoding's back-end path up to the [expert level](https://www.dicoding.com/certificates/JMZVV5DYRZN9). [All credentials →](https://realitaa.dev/credentials/)
+TypeScript · PHP · Python · Rust · Laravel · Vue · Nuxt · Tailwind CSS · PostgreSQL
 
 ## GitHub stats
 
@@ -48,7 +28,7 @@ I completed Dicoding's back-end path up to the [expert level](https://www.dicodi
 
 ## Say hello
 
-I like hearing about hard engineering problems and from people who enjoy making things. We can talk about anime too.
+[Email me](mailto:rezaputramulia@gmail.com), or find me here:
 
 <p>
   <a href="https://www.linkedin.com/in/realitaa"><img src="./assets/devicon--linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
