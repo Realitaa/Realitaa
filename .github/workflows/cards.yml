@@ -1,0 +1,42 @@
+name: Update stats cards
+
+on:
+  schedule:
+    - cron: "23 20 * * *" # 03:23 in Medan
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/cards/**", ".github/workflows/cards.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate cards
+        run: node .github/cards/cards.mjs "$RUNNER_TEMP/cards"
+        env:
+          PAT_1: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      # The cards branch always holds one commit, so main stays free of bot commits.
+      - name: Publish to the cards branch
+        run: |
+          git switch --orphan cards
+          cp "$RUNNER_TEMP"/cards/*.svg .
+          git add -- *.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update stats cards"
+          git push --force origin cards
