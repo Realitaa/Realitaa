@@ -2,7 +2,7 @@
 
 <p align="center">
   Full-stack developer and Computer Science student at Universitas Negeri Medan, Indonesia.<br />
-  I like to find out how things work, why someone built them that way, and whether there is a better way to do it.
+  The languages ​​I use most often are TypeScript/JavaScript. I typically build full-stack applications using Laravel, Nuxt, or Tauri. You can also talk to me about anime.
 </p>
 
 <p align="center">
@@ -17,9 +17,7 @@
 | --- | --- | --- |
 | [**MagangHub**](https://realitaa.dev/work/maganghub/) ([live](https://maganghub.csunimed.com)) | Runs my program's internships, from forming a group to the final certificate. In use. | Laravel, Vue, TypeScript, Inertia.js |
 | [**EcrivaAI**](https://realitaa.dev/work/ecrivaai/) ([live](https://ecrivai.csunimed.com)) | Essay assessment where AI gives the first feedback and teachers add their own scores. In a research trial. | Laravel, Vue, Gemini API |
-| [**ProcessQueue Scheduler**](https://realitaa.dev/work/processqueue-scheduler/) ([live](https://processqueue.realitaa.dev), [code](https://github.com/Realitaa/processqueue-scheduler)) | Animates seven CPU scheduling algorithms and explains every decision the scheduler makes. | Vue, TypeScript, Vitest |
 | [**YouTubeDiscordPresence**](https://realitaa.dev/work/youtube-discord-presence/) ([code](https://github.com/Realitaa/YouTubeDiscordPresence)) | My fork of [XFG16's project](https://github.com/XFG16/YouTubeDiscordPresence), with a new Rust host that brings it to Linux. | Rust, GitHub Actions |
-| [**FloodEvac**](https://realitaa.dev/work/floodevac/) ([code](https://github.com/Realitaa/floodevac)) | Finds evacuation routes around simulated floods, using roads and terrain. A prototype. | Python, NetworkX, GeoPandas |
 
 [All projects, with the problem and the decisions behind each one →](https://realitaa.dev/work/)
 
@@ -46,9 +44,7 @@ I completed Dicoding's back-end path up to the [expert level](https://www.dicodi
   <img src="https://raw.githubusercontent.com/Realitaa/Realitaa/cards/top-langs.svg" alt="Reza's most used languages" />
 </p>
 
-## Say hello
-
-I like hearing about hard engineering problems and from people who enjoy making things. We can talk about anime too.
+## Contact
 
 <p>
   <a href="https://www.linkedin.com/in/realitaa"><img src="./assets/devicon--linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
