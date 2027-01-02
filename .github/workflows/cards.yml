@@ -2,7 +2,7 @@ name: Update stats cards
 
 on:
   schedule:
-    - cron: "23 20 * * *" # 03:23 in Medan
+    - cron: "0 18 * * *" # Runs at 01:00 UTC+7
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,7 +25,7 @@ jobs:
       - name: Generate cards
         run: node .github/cards/cards.mjs "$RUNNER_TEMP/cards"
         env:
-          PAT_1: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+          PAT_1: ${{ secrets.GITHUB_TOKEN }}
 
       # The cards branch always holds one commit, so main stays free of bot commits.
       - name: Publish to the cards branch
